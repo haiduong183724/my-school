@@ -1,0 +1,2966 @@
+[
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 1,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế - Mức 1: ( Bộ khuôn sắt mức độ 1 ) Minh họa: Hình tam giác cạnh cong."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 2,
+    "title": "Bày tỏ và nói ra:",
+    "description": "Tự giới thiệu bản thân: Tên bản thân, tên bố mẹ, địa chỉ gia đình"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 3,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế - Mức 2 ( Bộ khuôn sắt mức độ 2 ) - Thiết kế đối xứng."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 4,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế -Mức 3 ( Bộ khuôn sắt mức độ 3 ) Đường viền đúp."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 5,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế - Mức 4 ( Bộ khuôn sắt mức độ 4 ) Thiết kế hình học"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 6,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế - Bộ khuôn sắt mức độ 5 Tạo bóng của một màu."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 7,
+    "title": "Các bài tập ngôn ngữ nói:",
+    "description": "Bài 3.3: Các thẻ định hướng - Chủ đề: Động vật ăn thịt - Động vật ăn cỏ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 8,
+    "title": "Các bộ khuôn sắt để thiết kế - Bộ khuôn sắt mức độ 6 - Hình ảnh phản chiếu",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 9,
+    "title": "Các bài tập ngôn ngữ nói: Các thẻ định hướng",
+    "description": "Chủ đề: Động vật hoang dã – Động vật nuôi"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 10,
+    "title": "Các bộ khuôn sắt để thiết kế - bộ khuôn sắt mức độ 7 – thiết kế phức hợp",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 11,
+    "title": "Các bài tập ngôn ngữ nói:",
+    "description": "Các thẻ định hướng - Chủ đề: Động vật ăn thịt – động vật ăn cỏ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 12,
+    "title": "Chuẩn bị viết với khuôn sắt:",
+    "description": "Các bộ khuôn sắt để thiết kế - bộ khuôn sắt mức độ 8 – thiết kế xoắn."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 13,
+    "title": "Các bài tập ngôn ngữ nói:",
+    "description": "Các thẻ định hướng - chủ đề: thực vật có hoa và thực vật không có hoa"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 14,
+    "title": "Các bộ khuôn sắt để thiết kế - bộ khuôn sắt mức độ 9– thiết kế xoắn phức hợp",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 15,
+    "title": "Các bài tập ngôn ngữ nói:",
+    "description": "Các thẻ định hướng – chủ đề: 5 thẻ tên của các loại quả"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 16,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : e,b + Chữ cát + Vật có âm e, b."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 17,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : ê, v + Chữ cát + Vật có âm ê, v"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 18,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : l, h + Chữ cát + Vật có âm l, h"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 19,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : o, c + Chữ cát + Vật có âm o, c"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 20,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : ô,ơ + Chữ cát + Vật có âm ô, ơ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 21,
+    "title": "Học âm thanh chữ cái:",
+    "description": "Chữ cát : i, a + Chữ cát + Vật có âm i,a"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 22,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát m, n + Chữ cát + Vật có m, n"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 23,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát d,đ + Chữ cát + Vật có d,đ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 24,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát t, th + Chữ cát + Vật có t, th"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 25,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát u, ư + Chữ cát + Vật có u,ư"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 26,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát x, ch + Chữ cát + Vật có x, ch"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 27,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát s, r + Chữ cát + Vật có s, r"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 28,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát k, kh + Chữ cát + Vật có k,kh"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 29,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát p, ph + Chữ cát + Vật có p, ph"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 30,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát nh + Chữ cát + Vật có nh"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 31,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát q, qu, gi + Chữ cát + Vật có q, qu, gi"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 32,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát ng, ngh + Chữ cát + Vật có ng, ngh"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 33,
+    "title": "Học âm thanh chữ cái:",
+    "description": "– Chữ cát y, tr + Chữ cát + Vật có y, tr"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 34,
+    "title": "Bắt đầu đọc:",
+    "description": "Bài tập chuẩn bị: chữ cái di động"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 35,
+    "title": "Bắt đầu đọc:",
+    "description": "Dấu sắc (chuẩn bị từ tương ứng)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 36,
+    "title": "Bắt đầu đọc:",
+    "description": "Dấu hỏi (chuẩn bị từ tương ứng)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 37,
+    "title": "Bắt đầu đọc:",
+    "description": "Dấu huyền, dấu ngã (chuẩn bị từ tương ứng)."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 38,
+    "title": "Sử dụng dấu: be - bè - bẽ - bẻ - bẹ",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 39,
+    "title": "Mức độ hồng",
+    "description": "(Giai đoạn : Ảnh tương ứng + sắp chữ rời) Xây dựng các từ độc lập - các bức tranh có âm hồng( Các từ sẽ ghép: bé, bê, ve, lê, hẹ, bò, cỏ, cô, cờ.)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 40,
+    "title": "Mức độ hồng. băt đầu phát âm đọc (Giai đoạn : Ảnh + thẻ chữ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 41,
+    "title": "Mức độ hồng: Bắt đầu phát âm đọc (Giai đoạn : Hộp bí mật - phát triển kĩ năng đọc thầm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 42,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Danh sách từ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 43,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc( Giai đoạn : Làm sách phát âm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 44,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Đọc câu)",
+    "description": "Đọc bài 8: Dải âm hồng Câu đọc: Bé vẽ bê. Mẹ bế bé. Ve ve ve, hè về. Bò bê có bó cỏ. Bé vẽ cô, bé vẽ cờ."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 45,
+    "title": "Mức độ hồng (Giai đoạn : Ảnh tương ứng + sắp chữ rời)",
+    "description": "Xây dựng các từ độc lập - các bức tranh có âm hồng (Các từ sẽ ghép: bi, cá, nơ, me, dê, đò, tổ, thỏ)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 46,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn: Ảnh + thẻ chữ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 47,
+    "title": "Mức độ hồng - Bắt đầu phát âm đọc",
+    "description": "(Giai đoạn : Hộp bí mật - phát triển kĩ năng đọc thầm)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 48,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn Danh sách từ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 49,
+    "title": "Mức độ hồng - Bắt đầu phát âm đọc (Giai đoạn 8: Làm sách phát âm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 50,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Đọc câu)",
+    "description": "Đọc bài 8: Dải âm hồng Bé hà có vở ô ly Bò bê có cỏ, bò bê no nê Bố thả cá mè, bé thả cá cờ. Cò bố mò cá, cò mẹ tha về tổ."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 51,
+    "title": "Mức độ hồng (Giai đoạn : Ảnh tương ứng + sắp chữ rời)",
+    "description": "Xây dựng các từ độc lập - các bức tranh có âm hồng ( Các từ sẽ ghép: nụ, thư, xe, chó, sẻ, rổ, kẻ, khế)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 52,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Ảnh + thẻ chữ)",
+    "description": "Các hộp bức tranh phát âm hồng. (nụ, thư, xe, chó, sẻ, rổ, kẻ, khế)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 53,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc",
+    "description": "( Giai đoạn : Hộp bí mật - phát triển kĩ năng đọc thầm."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 54,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc ( Giai đoạn Danh sách từ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 56,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Làm sách phát âm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 57,
+    "title": "Mức độ hồng. Bắt đầu phát âm đọc (Giai đoạn : Chuẩn bị cho việc đọc câu)",
+    "description": "Dải âm hồng Thứ tư, bé Hà thi vẽ Xe ô tô chở cá về thị xã Bé tô cho rõ chữ và số Chị Kha kẻ vở cho bá hà và bé lê Xe ô tô chở khỉ và sư tử về sở thú."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 58,
+    "title": "Mức Độ hồng: (Giai Đoạn 2: Ảnh tương ứng + sắp chữ rời)",
+    "description": "Xây Dựng các từ độc lập – các bức tranh có âm hồng (các từ sẽ ghép: phở, gà nhà, ghế, quê, giỏ, ngừ, nghệ, y tá, tre)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 59,
+    "title": "Mức Độ hồng- Bắt đầu phát âm đọc. (Giai đoạn : ảnh +thẻ chữ)",
+    "description": "Các hộp bức tranh phát âm hồng (phở, gà nhà, ghế, quê, giỏ, ngừ, nghệ, y tá, tre)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 60,
+    "title": "Mức độ hồng Bắt đầu phát âm đọc. (Giai Đoạn : danh sách từ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 61,
+    "title": "Mức Độ hồng -Bắt đầu phát âm đọc. (Giai đoạn làm sách phát âm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 62,
+    "title": "Mức độ hồng- Bắt đầu phát âm đọc. (Giai đoạn 10: Chuẩn bị cho việc đọc câu)",
+    "description": "Dải âm hồng Nhà dì na ở phố, nhà dì na có chó xù. nhà bà có tủ gỗ, ghế gỗ Chú tư ghé qua nhà, cho bé giỏ cá. Nghỉ hè, chị kha ra nhà bé nga Bé bị ho, mẹ cho bé ra y tế xã. Quê bé hà có nghề xẻ gỗ Phố bé nga có nghề giã giò."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 63,
+    "title": "Mức Độ xanh lá cây (vần) - Danh sách các từ màu xanh lá: (ia, ua, ưa.) ( an, ăn, ân)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 64,
+    "title": "Mức Độ xanh lá cây (vần):",
+    "description": "Danh sách các từ xanh là cây: (on, ôn, ơn) – ( en, ên, in, un)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 65,
+    "title": "Mức Độ xanh lá cây (vần) - Danh sách các từ : (am, ăm, âm) – ( om, ôm, ơm)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 66,
+    "title": "Mức độ xanh lá cây (vần)",
+    "description": "Danh sách các từ màu xanh lá: (ai, ay, ây) ( oi, ôi, ơi)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 67,
+    "title": "Mức Độ xanh lá cây (vần)",
+    "description": "Danh sách các từ màu xanh lá cây: ( ui, ưi) – ( ao, eo)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 68,
+    "title": "Mức Độ xanh lá cây (vần)",
+    "description": "Danh sách các từ màu xanh lá: (au, âu, êu) – (iu, ưu)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 69,
+    "title": "Mức Độ xanh lá cây (vần)",
+    "description": "Danh sách các từ xanh lá cây : (ac, ăc, âc) – (oc, ôc, uc, ưc)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 70,
+    "title": "Mức Độ xanh lá cây: (vần)",
+    "description": ":ư Danh sách các từ xanh lá cây ( at, ăt, ât) – (ot, ôt, ơt)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 71,
+    "title": "Mức Độ xanh lá cây: (vần)",
+    "description": "Danh sách các từ xanh lá cây: (et, êt,it) – (ut, ưt)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 72,
+    "title": "Mức độ xanh lá cây ( âm vần) Danh sách các từ màu xanh lá: (ap,ăp, âp) – ( op, ôp,ơp)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 73,
+    "title": "Mức độ xanh lá cây ( âm vần) Danh sách các từ màu xanh lá: (ep, êp,ip, up) – (anh, ênh, inh)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 74,
+    "title": "Mức độ xanh lá cây ( âm vần) Danh sách các từ màu xanh lá: ( ach, êch, ich) – ( ang, ăng, âng)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 75,
+    "title": "Mức độ màu xanh lá cây ( vần) danh sách các từ màu xanh lá: (ong, ông, ung, ưng) – (iêc, iên, iêp)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 76,
+    "title": "Mức độ màu xanh lá cây ( vần) : danh sách các từ màu xanh lá: (iêng, iêm, yên) – ( iêt, iêu, yêu)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 77,
+    "title": "Mức Độ xanh lá cây (vần) Danh sách các từ màu xanh lá: (uôi, uôm) – (uôc, uôt)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 78,
+    "title": "Mức độ xanh lá cây(âm vần): danh sách các từ màu xanh lá: oe, uy, uya",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 79,
+    "title": "Mức độ xanh lá cây(âm vần): danh sách các từ màu xanh lá: oan, oăn",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 80,
+    "title": "Mức độ xanh lá cây(âm vần): danh sách các từ màu xanh lá: oanh, oach",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 81,
+    "title": "Mức độ xanh lá cây(âm vần): danh sách các từ màu xanh lá: uân, uyên",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 82,
+    "title": "Mức độ xanh lá cây(âm vần): danh sách các từ màu xanh lá:uynh, uych",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 83,
+    "title": "Đọc truyện",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 84,
+    "title": "Bảng trắng",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 85,
+    "title": "Bảng vuông",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 86,
+    "title": "Các bài tập phân loại:",
+    "description": "Phân loại các chữ cát (nhóm 1: c, a,o,d,g,s,f,e)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 87,
+    "title": "Các bài tập phân loại:",
+    "description": "– Phân loại các chữ cát (nhóm 2: n,m,r,p,b,h)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 88,
+    "title": "Các bài tập phân loại :",
+    "description": "Phân loại các chữ cát ( I,j,k,l, t,u – nhóm 3)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 89,
+    "title": "Các bài tập phân loại :",
+    "description": "Phân loại các chữ cát (v,w, x, y, z – Nhóm 4)"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 90,
+    "title": "Viết trên giấy:",
+    "description": "– Viết trên giấy (GV tự sáng tạo ra bài tập )"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 91,
+    "title": "Viết trên giấy:",
+    "description": "Viết trên giấy"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 92,
+    "title": "Danh từ:",
+    "description": "Giới thiệu danh từ."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 93,
+    "title": "Danh từ:",
+    "description": "Trang trại với danh từ."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 94,
+    "title": "Danh từ:",
+    "description": "Phối hợp đồ vật với thẻ danh từ."
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 95,
+    "title": "Tính từ:",
+    "description": "Giới thiệu tính từ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 96,
+    "title": "Động từ:",
+    "description": "Giới thiệu động từ"
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 97,
+    "title": "Nhận biết bảng: Giới thiệu đường kẻ ngang 1-6",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 98,
+    "title": "Nhận biết bảng: Giới thiệu đường kẻ dọc",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 99,
+    "title": "Nhận biết vở ô ly- Đường kẻ ngang",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 100,
+    "title": "Nhận biết vở ô ly - Đường kẻ dọc",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 101,
+    "title": "Giới thiệu ô li - Nhận biết ô li (ô lẻ)",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 102,
+    "title": "Giới thiệu ô ly- xây nhà tầng",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 103,
+    "title": "Giới thiệu ô ly- xây tầng hầm",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 104,
+    "title": "Đọc truyện",
+    "description": ""
+  },
+  {
+    "domain": "NGÔN NGỮ",
+    "num": 108,
+    "title": "Đọc truyện",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 1,
+    "title": "Gậy đỏ",
+    "description": "So sánh khoảng cách gần và sắp xếp trình tự Khái niệm Dài – Ngắn +Mở rộng: Đi lấy 1 gậy"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 2,
+    "title": "Gậy đỏ - So sánh tương đối Dài hơn",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 3,
+    "title": "Gậy đỏ - So sánh tương đối Ngắn hơn",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 4,
+    "title": "Gậy đỏ - So sánh tương đối Dài nhất / Ngắn nhất",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 5,
+    "title": "Gậy đỏ - So sánh tuyệt đối Dài nhất / Ngắn nhất",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 6,
+    "title": "Gậy đỏ - Xếp phương thẳng đứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 7,
+    "title": "Gậy đỏ - Xếp mê cung",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 8,
+    "title": "Gậy đỏ - TC: Phân loại tuyệt đối",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 9,
+    "title": "Bảng xúc giác 1",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 10,
+    "title": "Bảng xúc giác 2",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 11,
+    "title": "Bảng xúc giác 3",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 12,
+    "title": "Miếng nhám nhẵn ( Thẻ xúc giác – Chọn 2 cực)",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 13,
+    "title": "Sờ các loại vải",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 14,
+    "title": "Bảng trọng lượng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 15,
+    "title": "Phân loại các màu cơ bản",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 16,
+    "title": "Lọ nhiệt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 17,
+    "title": "Hộp âm thanh",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 18,
+    "title": "TH – Bài 1: Giới thiệu tháp hồng, giới thiệu khối lập phương",
+    "description": "và khái niệm To – Nhỏ"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 19,
+    "title": "TH – Bài 2: So sánh khoảng cách gần và xếp tháp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 20,
+    "title": "TH – Bài 3.1: Xếp khép góc, bài học 3 bước so sánh tương đối",
+    "description": "( To hơn)"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 21,
+    "title": "TH – Bài 3.2: Xếp khép góc, bài học 3 bước so sánh tương đối",
+    "description": "( Nhỏ hơn)"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 22,
+    "title": "TH- Bài 4: Xếp hàng ngang và so sánh tuyệt đối",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 23,
+    "title": "TH – TC 1: Phần loại khoảng cách tuyệt đối",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 24,
+    "title": "TH – TC 2: Phân loại ở trung điểm",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 25,
+    "title": "TH – TC 3: Lập thể",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 26,
+    "title": "TH – So thẻ và khối tháp hồng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 27,
+    "title": "TH – Một số cách xếp tháp hồng",
+    "description": "( Xếp tháp theo ảnh)"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 28,
+    "title": "TN – Bài 1: Giới thiệu thang nâu,",
+    "description": "Giới thiệu khối lăng trụ và khái niệm Dày – Mỏng"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 29,
+    "title": "TN – Bài 2: So sánh khoảng cách gần và xếp thang nâu",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 30,
+    "title": "TN – Bài 3.1: Xếp thang",
+    "description": "Bài học 3 bước so sánh tương đối ( Dày hơn)"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 31,
+    "title": "TN – Bài 3.2. Xếp thang",
+    "description": "Bài học 3 bước so sánh tương đối ( Mỏng hơn )."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 32,
+    "title": "TN - Bài 4 - Xếp thang và so sánh tuyệt đối",
+    "description": "+ NAMC: Thực hiện một bài tập lập thể."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 33,
+    "title": "TN - TC 1: Phân loại khoảng cách tuyệt đối",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 34,
+    "title": "TN - TC 2: Phân loại ở trung điểm",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 35,
+    "title": "TN – TC 3: Trò chơi lập thể",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 36,
+    "title": "TN - Xếp thẳng đứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 37,
+    "title": "TN + TH: Bài 1- Phối hợp ngang",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 38,
+    "title": "TN + TH: Bài 2 - Phối hợp đứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 39,
+    "title": "TN + TH: Bài 3 - Phối hợp xây thành",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 40,
+    "title": "Hình trụ có núm 1 ( To, nhỏ )",
+    "description": "So sánh tương đối ( To - To hơn - To nhất)."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 41,
+    "title": "Hình trụ có núm 1 ( To, nhỏ )",
+    "description": "So sánh tương đối ( Nhỏ - Nhỏ hơn - Nhỏ nhất )."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 42,
+    "title": "Hình trụ có núm 2 ( Nông, sâu )",
+    "description": "So sánh tương đối ( Nông - Nông hơn - Nông nhất )"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 43,
+    "title": "Hình trụ có núm 2 ( Nông, sâu )",
+    "description": "So sánh tương đối ( Sâu - Sâu hơn – Sâu nhất )"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 44,
+    "title": "Hình trụ có núm 3 ( Dày - Mỏng ) - So sánh tương đối ( Dày hơn )",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 45,
+    "title": "Hình trụ có núm 3 ( Dày - Mỏng ) - So sánh tương đối ( Mỏng hơn )",
+    "description": "& So sánh tuyện đối Dày nhất - Mỏng nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 46,
+    "title": "Hình trụ có núm 4 ( Cao - Thấp ) - So sánh tương đối ( Cao hơn )",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 47,
+    "title": "Hình trụ có núm 4 ( Cao - Thấp ) - So sánh tương đối ( Thấp hơn )",
+    "description": "& So sánh tuyệt đối Cao nhất - Thấp nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 48,
+    "title": "Phối hợp 2 bộ trụ có núm",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 49,
+    "title": "Phối hợp 3 bộ trụ có núm",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 50,
+    "title": "Phối hợp 4 bộ trụ có núm",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 51,
+    "title": "Hình trụ không núm, bộ vàng ( To - Nhỏ ) – Xếp tháp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 52,
+    "title": "Hình trụ không núm, bộ vàng ( To - Nhỏ )",
+    "description": "– So sánh tương đối To hơn."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 53,
+    "title": "Hình trụ không núm, bộ vàng ( To - Nhỏ )",
+    "description": "So sánh tương đối Nhỏ hơn. & So sánh tuyệt đối To nhất – Nhỏ nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 54,
+    "title": "Hình trụ không núm, bộ xanh lá ( Nông - Sâu ) – Xếp tháp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 55,
+    "title": "Hình trụ không núm, bộ xanh lá ( Nông – Sâu )",
+    "description": "So sánh tương đối Nông hơn."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 56,
+    "title": "Hình trụ không núm, bộ xanh lá ( Nông – Sâu )",
+    "description": "So sánh tương đối Sâu hơn. & So sánh tuyệt đối Nông nhất - Sâu nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 57,
+    "title": "Hình trụ không núm, bộ đỏ ( Dày - Mỏng ) - Xếp tháp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 58,
+    "title": "Hình trụ không núm, bộ đỏ ( Dày - Mỏng )",
+    "description": "So sánh tương đối Dày hơn"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 59,
+    "title": "Hình trụ không núm, bộ đỏ ( Dày - Mỏng )",
+    "description": "So sánh tương đối Mỏng hơn. & So sánh tuyệt đối dày nhất - mỏng nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 60,
+    "title": "Hình trụ không núm, bộ xanh dương ( Cao - thấp) - Xếp tháp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 61,
+    "title": "Hình trụ không núm, bộ xanh dương ( Cao - Thấp )",
+    "description": "So sánh tương đối Cao hơn."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 62,
+    "title": "Hình trụ không núm, bộ xanh dương ( Cao - thấp )",
+    "description": "So sánh tương đối Thấp hơn. & So sánh tuyệt đối Cao nhất - Thấp nhất."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 63,
+    "title": "Phối hợp bộ trụ vàng với bộ trụ có núm tương ứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 64,
+    "title": "Phối hợp bộ trụ xanh lá với bộ trụ có núm tương ứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 65,
+    "title": "Phối hợp bộ trụ đỏ với bộ trụ có núm tương ứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 66,
+    "title": "Phối hợp bộ trụ xanh dương với bộ trụ có núm tương ứng",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 67,
+    "title": "Phối hợp 3 hình trụ vàng, đỏ, xanh lá",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 68,
+    "title": "Làm việc với túi bí mật",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 69,
+    "title": "Khay hình cơ bản ( Khay hình biểu diễn )",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 70,
+    "title": "Khay hình cơ bản và thẻ",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 71,
+    "title": "Khay hình 1: 6 hình tròn",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 72,
+    "title": "Khay hình 1 và cả 3 loại thẻ đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 73,
+    "title": "Khay hình 2: 6 hình chữ nhật",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 74,
+    "title": "Khay hình 2 và 3 loại thẻ : đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 75,
+    "title": "Khay 3: 6 hình tam giác",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 76,
+    "title": "Khay hình 3 và 3 loại thẻ: Đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 77,
+    "title": "Khay hình 4: 6 hình nhiều cạnh",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 78,
+    "title": "Khay hình 4 và 3 loại thẻ: Đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 79,
+    "title": "Khay hình 5: 4 hình 4 cạnh",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 80,
+    "title": "Khay hình 5 và 3 loại thẻ: Đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 81,
+    "title": "Khay hình 6: 4 hình cạnh cong",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 82,
+    "title": "Khay hình 6 và 3 loại thẻ: Đặc, viền đậm, viền nhạt",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 83,
+    "title": "Làm việc với tủ thực vật - Khay 1",
+    "description": "Phần 1: Làm việc với tủ thực vật khay 1"
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 84,
+    "title": "Làm việc với tủ thực vật - Khay 1",
+    "description": "Phần 2: Các thẻ đặc. Phần 3: Các thẻ đậm và nhạt."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 85,
+    "title": "Làm việc với tủ thực vật - Khay 1",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 86,
+    "title": "Làm việc với tủ thực vật - Khay 2",
+    "description": "Phần 1 : Làm việc với tủ thực vật - Khay 2.và 3 loại thẻ : đặc, viền đậm, viền nhạt."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 87,
+    "title": "Làm việc với tủ thực vật - Khay 2",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 88,
+    "title": "Làm việc với tủ thực vật - Khay 3",
+    "description": "Phần 1: Làm việc với tủ thực vật - Khay 3. Phần 2: Các thẻ đặc. Phần 3: Các thẻ đậm và nhạt."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 89,
+    "title": "+ Làm việc với tủ thực vật - Khay 3",
+    "description": "Thể hiện 1 bài tập lập thể."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 90,
+    "title": "Làm việc với tủ thực vật - Khay 4",
+    "description": "Phần 1: Làm việc với tủ thực vật - Khay 4. Phần 2: Các thẻ đặc. Phần 3: Các thẻ đậm và nhạt."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 91,
+    "title": "Làm việc với tủ thực vật - Khay 4",
+    "description": "Thể hiện 1 bài tập lập thể."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 92,
+    "title": "Hộp tam giác",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 93,
+    "title": "Hộp chữ nhật ( 1 )",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 94,
+    "title": "Hộp chữ nhật( 2)",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 95,
+    "title": "Hộp lục giác lớn",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 96,
+    "title": "Hộp lục giác nhỏ",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 97,
+    "title": "Hộp tam giác màu xanh xây dựng – Bài 1",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 98,
+    "title": "Các khối hình học màu xanh- Bài 1",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 99,
+    "title": "Các khối hình học màu xanh – Bài 2",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 100,
+    "title": "Các khối hình học màu xanh – Bài 3",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 101,
+    "title": "Các khối hình học màu xanh- Bài 4.1:",
+    "description": "Giới thiệu tên 3 khối hình bằng bài học 3 bước kết hợp với thẻ tên: Khối vuông đáy lăng trụ, khối trụ , khối lập phương."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 102,
+    "title": "Các khối hình học màu xanh – Bài 4.2: Giới thiệu tên 3 khối hình bằng bài học 3 bước kết hợp với thẻ tên: Khối hình tam giác đáy lăng trụ, khối hình tròn, khối vuông đáy chóp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 103,
+    "title": "Các khối hình học màu xanh- Bài 4.3:",
+    "description": "Giới thiệu tên 4 khối hình bằng bài học 3 bước kết hợp với thẻ tên: Khối cầu, khối elip, khối trứng, khối tam giác đáy chóp."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 104,
+    "title": "Khối hình học màu xanh và thẻ hình phẳng:",
+    "description": "Khối vuông đáy lăng trụ, khối trụ, khối lập phương."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 105,
+    "title": "Khối hình học màu xanh và thẻ hình phẳng: Khối hình tam giác đáy lăng trụ, khối hình nón, khối vuông đáy chóp",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 106,
+    "title": "Khối hình học màu xanh và thẻ hình phẳng:",
+    "description": "Khối cầu, khối elip, khối trứng, khối tam giác đáy chóp."
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 107,
+    "title": "Khối nhị thức – bài 1",
+    "description": ""
+  },
+  {
+    "domain": "GIÁC QUAN",
+    "num": 108,
+    "title": "Khối tam thức – Bài 1",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 1,
+    "title": "Gậy số - Bài 1: Bài tập giới thiệu",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 2,
+    "title": "Gậy số - Bài 2.1: Học đếm từ 1 - 3",
+    "description": "Mở rộng: Chơi trò chơi “ Làm ơn mang cho tôi”."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 3,
+    "title": "Gậy số - Bài 2.2: Học đếm từ 4 - 6",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 4,
+    "title": "Gậy số - Bài 2.3: Học đếm từ 7 - 10",
+    "description": "Mở rộng: Học để phân biệt các lượng"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 5,
+    "title": "Số cát từ 1-3",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 6,
+    "title": "Số cát 4-6",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 7,
+    "title": "Số cát 7-10",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 8,
+    "title": "Đặt các số cát theo trình tự 1 - 9",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 9,
+    "title": "Gậy số và thẻ ( 1 - 3)",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 10,
+    "title": "Gậy số và thẻ ( 4 - 6 )",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 11,
+    "title": "Gậy số và thẻ ( 7 - 10 )",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 12,
+    "title": "Hộp que tính ( Thêm phần buộc que tính )",
+    "description": "Mở rộng: Thay đổi trật tự."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 13,
+    "title": "Thẻ số và lượng - Số và chấm tròn",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 14,
+    "title": "Thẻ số và lượng - Số và chấm tròn",
+    "description": "Nhận biết các số chẵn và lẻ. Mở rộng: Trò chơi số 0."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 15,
+    "title": "Hệ thập phân ( Nhóm 2 ) – Bài 1: Giới thiệu hệ thập phân",
+    "description": "( Bài học đơn vị, chục, trăm, nghìn ). Nhóm bài mở rộng Giới thiệu giáo cụ hạt vàng – giáo cụ gỗ. Lấy đi một loại."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 16,
+    "title": "Hệ thập phân ( Nhóm 2 ) – Bài 2: Trò chơi vượt quá chín",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 17,
+    "title": "Hệ thập phân ( Nhóm 2 ) – Bài 3: Trò chơi đếm nhóm",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 18,
+    "title": "Ghi số hệ thập phân: Bài 1- Giới thiệu ký hiệu hệ thập phân",
+    "description": "( Giới thiệu thẻ số lớn ). Nhóm bài mở rộng :Giới thiệu các thẻ số lớn."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 19,
+    "title": "Ghi số hệ thập phân – Mở rộng bài 1. Lập số 1111",
+    "description": "Kiểm tra kích cỡ của các thẻ số."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 20,
+    "title": "Ghi số hệ thập phân: Bài 2 - Hoàn thành sắp xếp thẻ số lớn",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 21,
+    "title": "Ghi số hệ thập phân: Bài 3 - Trò chơi nhận dạng các số",
+    "description": "( Nhận dạng thẻ số lớn - nhóm trò chơi nhận dạng thẻ số lớn."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 22,
+    "title": "Ghi số hệ thập phân: Exercise 4 - Nhóm trò chơi phối hợp số và giá trị",
+    "description": "( Trò chơi ghép số và lượng ). Nhóm bài tập mở rộng: Phối hợp lượng và số. Phối hợp giáo cụ hạt vàng với thẻ số nhỏ. Mở rộng: Sử dụng mảnh giấy số."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 23,
+    "title": "Trò chơi ghép số và lượng",
+    "description": "Nhóm bài tập mở rộng: Phối hợp lượng và số. Mở rộng: Giới thiệu các số và lượng với 0."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 24,
+    "title": "Ghi số hệ thập phân: Bài 5 - Trò chơi đổi số",
+    "description": "( Không vượt quá 9999 )"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 25,
+    "title": "Trò chơi đổi số",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 26,
+    "title": "Trò chơi đổi số",
+    "description": "Mở rộng: Chuẩn bị để trừ nâng cao"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 27,
+    "title": "Ghi số hệ thập phân: Bài 6 - Tầm nhìn của chim",
+    "description": "( Ghép tương ứng giữa số và lượng )."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 28,
+    "title": "Đếm tuyến tính ( Nhóm 3 ) - Bài 1: Chuỗi hạt màu",
+    "description": "( Xếp bậc thang - Trò chơi nhận biết màu)."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 29,
+    "title": "Đếm tuyến tính: Bài 4- Học tên từ 11- 19",
+    "description": "( Đếm từ 11- 19 bằng chuỗi hạt)."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 30,
+    "title": "Đếm tuyến tính: Bài 5- Xác định số từ 11- 99 phản segan",
+    "description": "(Nhận biết các số từ 11- 19)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 31,
+    "title": "Đếm tuyến tính: Bài 6 – lượng và số từ 11 -19",
+    "description": "Phối hợp lượng và số 11 -19 ( Phản segan kết hợp chuỗi hạt, chuỗi chục và chuỗi màu)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 32,
+    "title": "Đếm tuyến tính: Bài 7 – Học tên 10 – 90",
+    "description": "( Đếm từ 10 – 90 bằng chuỗi hạt màu)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 33,
+    "title": "Nhận biết các số từ 10 – 90",
+    "description": "(Xác định số từ 10 – 90 phản segan )"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 34,
+    "title": "Đếm tuyến tính: Bài 9 – Lượng và số 10 – 90",
+    "description": "( Phối hợp lượng và số 10 – 90 phản segan kết hợp chuỗi hạt chục)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 35,
+    "title": "Đếm tuyến tính:",
+    "description": "Phối hợp lượng và số từ 11- 99"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 36,
+    "title": "Đếm tuyến tính với tủ hạt, STAGE A – đến từ 1 – 100",
+    "description": "Bài 1: Chuỗi 100."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 37,
+    "title": "Đếm tuyến tính với tủ hạt, STAGE A – đến từ 1 – 100",
+    "description": "Bài 2: Bảng 100."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 38,
+    "title": "Bài 3 – Number roll ( Rolling paper)",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 39,
+    "title": "Chuỗi hạt màu xây dựng hình vuông",
+    "description": "(Bài này cắt nhỏ, 1-2;3-4;5-6;7-8; 9-10.)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 40,
+    "title": "Đếm tuyến tính với tủ hạt, STAGE B – đến từ 1 – 1000",
+    "description": "Bài 1: Chuỗi 1000"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 41,
+    "title": "Đếm nhảy cách : Bài 1 – đếm nhảy cách các chuỗi ngắn- giới thiệu chuỗi 5",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 42,
+    "title": ": Đếm nhảy cách",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 43,
+    "title": ":",
+    "description": "Bài 1-Phép cộng không đổi. Mở rộng: Giới thiệu các kí hiệu toán."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 44,
+    "title": "Bốn phép tính với giáo cụ hạt vàng – Phép tính cộng:",
+    "description": "Bài 2-Phép cộng có đổi."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 45,
+    "title": "Bốn phép tính với giáo cụ hạt vàng- Phép nhân không nhớ",
+    "description": "(Phép nhân không đổi). Mở rộng: Giới thiệu các kí hiệu toán."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 46,
+    "title": "Bốn phép tính với giáo cụ hạt vàng- Phép nhân có nhớ",
+    "description": "(Phép nhân có đổi)."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 47,
+    "title": "Phép trừ- Bài 1: Phép trừ không nhớ",
+    "description": "(Phép trừ không đổi). Mở rộng: Giới thiệu các kí hiệu toán."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 48,
+    "title": "Phép trừ- Bài 1: Phép trừ không nhớ",
+    "description": "(Phép trừ có đổi)."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 49,
+    "title": "Phép chia: Bài 1: Phép chia không nhớ",
+    "description": "( Phép chia không đổi.) Mở rộng: Giới thiệu các kí hiệu toán."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 50,
+    "title": "Phép chia: Bài 2: Phép chia có nhớ",
+    "description": "Phép chia có đổi."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 51,
+    "title": "Phép chia có dư",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 52,
+    "title": "Trò chơi con rắn dương: Step 1 + step2 + step 3",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 53,
+    "title": "Trò chơi con rắn dương: Step 4",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 54,
+    "title": "Trò chơi con rắn dương: Kiểm tra lại câu trả lời trong Snake game",
+    "description": "( trò chơi con rắn mở rộng)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 55,
+    "title": "Phép cộng với thanh cộng",
+    "description": "( cộng với thanh cộng)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 56,
+    "title": "Phép cộng với thanh cộng - Các bài tập cộng giao hoán",
+    "description": ""
+  },
+  {
+    "domain": "TOÁN",
+    "num": 57,
+    "title": "Cộng với các chuỗi hạt màu:",
+    "description": "Bài 1: Bảng cộng với các chuỗi hạt màu ( phối hợp bảng cộng với chuỗi hạt màu) – bảng 2,3,4,5."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 58,
+    "title": "Cộng với các chuỗi hạt màu:",
+    "description": "Bài 1: Bảng cộng với các chuỗi hạt màu ( phối hợp bảng cộng với chuỗi hạt màu) – bảng 6, 7, 8,9, 10."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 59,
+    "title": "Cộng với các gậy số nhỏ:",
+    "description": "Bài: cộng với các gậy số nhỏ ( phối hợp 2 bộ gậy số nhỏ) Bảng cộng 1, 2, 3,4, 5."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 60,
+    "title": "Cộng với các gậy số nhỏ:",
+    "description": "Bài: cộng với các gậy số nhỏ ( phối hợp 2 bộ gậy số nhỏ) Bảng cộng 6,7,8,9."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 61,
+    "title": "Cộng với các gậy số nhỏ",
+    "description": "( Tính chất giao hoán phép cộng 1 + 9 = 9+1)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 62,
+    "title": "Phép cộng với Stamp game",
+    "description": "Bài 1: Phép cộng không nhớ với Stamp game. Cộng phát triển với các số 0 ở tổng."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 63,
+    "title": ": Phép cộng với Stamp game",
+    "description": "Cộng phát triển với các số 0 ở tổng."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 64,
+    "title": "Phép nhân với Stamp game",
+    "description": "Bài 1: Phép nhân không nhớ với Stamp game"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 65,
+    "title": "Phép nhân với Stamp game",
+    "description": "Bài 1: Phép nhân có nhớ với Stamp game"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 66,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 1: Phép nhân với sơ đồ các chuỗi hạt - bảng 2."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 67,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 2: Phép nhân với sơ đồ các chuỗi hạt - bảng 3."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 68,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 4."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 69,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 5."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 70,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 6."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 71,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 7."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 72,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 8."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 73,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 9."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 74,
+    "title": "Phép nhân với các chuỗi hạt ( phép nhân hình học):",
+    "description": "Bài 3: Phép nhân với sơ đồ các chuỗi hạt - bảng 10."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 75,
+    "title": "Phép trừ với Stamp game",
+    "description": "Bài 1: Phép trừ có nhớ với Stamp game Trừ với sô 0 trong số bị trừ."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 76,
+    "title": "phép trừ với các chuỗi hạt ngắn:",
+    "description": "Bài 1. Phép trừ với các chuỗi hạt màu"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 77,
+    "title": "phép trừ với gậy số nhỏ:",
+    "description": "Bài 1. Phép trừ với gậy số nhỏ."
+  },
+  {
+    "domain": "TOÁN",
+    "num": 78,
+    "title": "Phép chia : Bài 1 - phép chia không dư với stamp game",
+    "description": "( phép chia cơ bản với stamp game)"
+  },
+  {
+    "domain": "TOÁN",
+    "num": 79,
+    "title": "Phép chia : Bài 1 - phép chia không dư với stamp game",
+    "description": "( phép chia cơ bản với stamp game) – Nâng cao."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 1,
+    "title": "Lựa chọn 1 cái thảm",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 2,
+    "title": "Mang 1 cái khay",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 3,
+    "title": "Mang 1 cái bình",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 4,
+    "title": "Mang một cốc đựng nước",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 5,
+    "title": "Cầm một cái thìa",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 6,
+    "title": "Mở và đóng nắp hộp",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 7,
+    "title": "Cuộn và mở một cái thảm",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 8,
+    "title": "Gấp và mở một cái thảm to",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 9,
+    "title": "Xâu hạt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 10,
+    "title": "Đổ gạo từ bình này sang bình khác",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 11,
+    "title": "Đổ nước từ một cái bình vào một cái bình khác",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 12,
+    "title": "Lau nước",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 13,
+    "title": "Đổ nước từ bình này sang bình khác",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 14,
+    "title": "Xúc hạt gỗ",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 15,
+    "title": "Xúc hạt đậu",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 16,
+    "title": "Mở trang sách",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 17,
+    "title": "Vắt bọt biển",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 18,
+    "title": "Đổ gạo ra nhiều cái đựng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 19,
+    "title": "Đổ nước ra nhiều cái đựng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 20,
+    "title": "Sử dụng ống nhỏ giọt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 21,
+    "title": "Chuyển nước với một cái muôi",
+    "description": "Chuyển nước với một cái ống bóp."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 22,
+    "title": "Hỉ mũi",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 23,
+    "title": "Rửa tay",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 24,
+    "title": "Đánh răng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 25,
+    "title": "Vắt 1 cái khăn ướt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 26,
+    "title": "Rửa mặt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 27,
+    "title": "Cắt móng tay",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 28,
+    "title": "Hướng dẫn cầm đũa",
+    "description": "Chuyển đồ vật bằng đũa."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 29,
+    "title": "Hướng dẫn cầm kẹp",
+    "description": "Phân loại các hạt đậu dùng cái kẹp."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 30,
+    "title": "Đóng và mở những cái đựng:",
+    "description": "+ Mở và đóng các hộp."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 31,
+    "title": "Đóng và mở những cái đựng:",
+    "description": "+ Mở và đóng các nắp chai, lọ."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 32,
+    "title": "Học cách lắc chai",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 33,
+    "title": "Cách sử dụng kéo",
+    "description": "+ Cắt theo đường kẻ."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 34,
+    "title": "Sử dụng kẹp: Kẹp lên thành giỏ",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 35,
+    "title": "Kẹp quần áo:",
+    "description": "+ Kẹp quần áo lên dây phơi."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 36,
+    "title": "Gấp khăn",
+    "description": "Cuộn tất."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 37,
+    "title": "Gấp quần",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 38,
+    "title": "Gấp áo phông",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 39,
+    "title": "Gấp áo sơ mi (Áo khoác)",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 40,
+    "title": "Mở và đóng các khóa sử dụng các khung áo:",
+    "description": "1. Khung cúc áo."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 41,
+    "title": "Mở và đóng các khóa sử dụng các khung áo:",
+    "description": "2. Khung cúc bấm."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 42,
+    "title": "Mở và đóng các khóa sử dụng các khung áo:",
+    "description": "3. Khung khóa kéo."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 43,
+    "title": "Mở và đóng các khóa sử dụng các khung áo",
+    "description": "4. Khung khóa móc."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 44,
+    "title": "Mở và đóng các khóa sử dụng các khung áo",
+    "description": "5. Khung khóa da."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 45,
+    "title": "Buộc một cái nơ và thắt nơ sử dụng khung áo",
+    "description": "1. Khung nơ. + Buộc một cái nơ."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 46,
+    "title": "Buộc một cái nơ và thắt nơ sử dụng khung áo",
+    "description": "2. Khung dây giày. + Buộc dây giày."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 47,
+    "title": "Quét bụi bằng chổi phất trần",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 48,
+    "title": "Sử dụng một cái xẻng và một cái chổi",
+    "description": "Quét rác trên khay."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 49,
+    "title": "Sử dụng một cái xẻng và một cái chổi:",
+    "description": "Quét rác trên sàn."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 50,
+    "title": "Lau bàn",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 51,
+    "title": "Làm sạch một cái khay",
+    "description": "Làm sạch một cái bảng phấn, bảng trắng hoặc giá vẽ."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 52,
+    "title": "Chuẩn bị bàn ăn",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 53,
+    "title": "Phân loại thìa, dao, dĩa",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 54,
+    "title": "Bánh mì bơ",
+    "description": "+ Chia sẻ đồ ăn cùng bạn."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 55,
+    "title": "Cách dùng dao",
+    "description": "+ Thái chuối."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 56,
+    "title": "Làm nước cam",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 57,
+    "title": "Cách dùng 1 cái nạo",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 58,
+    "title": "Nạo vỏ và thái cà rốt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 59,
+    "title": "Nạo vỏ và thái dưa chuột",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 60,
+    "title": "Gieo hạt",
+    "description": "+ Theo dõi sự sinh trưởng của cây."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 61,
+    "title": "Chăm sóc một cái cây",
+    "description": "1. Tưới nước cho cây. 2. Làm sạch lá cây. + Tỉa cây."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 62,
+    "title": "Đánh bóng gương",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 63,
+    "title": "Đánh bóng kính râm",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 64,
+    "title": "Đánh bóng đồ bạc, đồng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 65,
+    "title": "Đánh giày",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 66,
+    "title": "Phân loại đồ vật để tái sử dụng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 67,
+    "title": "Rây đường và gạo",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 68,
+    "title": "Đóng đinh",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 69,
+    "title": "Gói quà",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 70,
+    "title": "Chuẩn bị vali:",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 71,
+    "title": "Gõ cửa",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 72,
+    "title": "Mở và đóng cửa nhẹ nhàng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 73,
+    "title": "Cắm hoa",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 74,
+    "title": "Hạt đậu nảy mầm:",
+    "description": "Gieo hạt. Quan sát quá trình hạt nảy mầm."
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 75,
+    "title": "Tạo bọt xà phòng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 76,
+    "title": "Giặt khăn",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 77,
+    "title": "Giặt quần áo",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 78,
+    "title": "Làm sạch thảm",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 79,
+    "title": "Rửa cốc",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 80,
+    "title": "Rửa bát, đĩa các loại",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 81,
+    "title": "Làm sạch bình hoa",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 82,
+    "title": "Ghi nhớ các đồ vật",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 83,
+    "title": "Sáng tạo các thiết kế bằng ấn ghim",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 84,
+    "title": "Sáng tạo các thiết kế với bảng dây chun",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 85,
+    "title": "Làm nước chanh",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 86,
+    "title": "Cắt gọt các loại quả",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 87,
+    "title": "Làm món hoa quả dầm",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 88,
+    "title": "Làm con rối cúc",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 89,
+    "title": "Làm vòng tay tình bạn đơn giản (Xâu vòng)",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 90,
+    "title": "Làm vòng tay tình bạn phức tạp (Đan dây)",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 91,
+    "title": "Nhập vai cách ứng xử tốt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 92,
+    "title": "Làm một quyển sách về cách cư xử tốt",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 93,
+    "title": "Phân loại đồ vật tái sử dụng",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 94,
+    "title": "Gọt bút chì",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 95,
+    "title": "Xếp sách vở vào cặp",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 96,
+    "title": "Làm thiệp mời và viết lời cảm ơn",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 97,
+    "title": "Chăm sóc vật nuôi",
+    "description": ""
+  },
+  {
+    "domain": "THỰC HÀNH CUỘC SỐNG",
+    "num": 98,
+    "title": "Làm vườn",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 1,
+    "title": ":",
+    "description": "Đất , nước, không khí."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 2,
+    "title": "Học bảng lịch",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 3,
+    "title": "Nhận biết đồ vật sống và không sống trong môi trường",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 4,
+    "title": "Giới thiệu trái đất và các lục địa của nó :",
+    "description": "Đất và nước trên trái đất."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 5,
+    "title": "Học trình tự các ngày trong tuần",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 6,
+    "title": "Khám phá hiện tượng từ tính",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 7,
+    "title": "Hiểu thực vật và động vật",
+    "description": "Dán nhãn thực vật và động vật"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 8,
+    "title": "Các lục địa",
+    "description": "Các mảnh ghép bản đồ thế giới Các mảnh ghép bản đồ bán cầu."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 9,
+    "title": "Khám phá chìm nổi",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 10,
+    "title": "Thẻ danh pháp các lớp vỏ trái đất",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 11,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 2.1 Tên các lục địa trên bản đồ ghép: Châu Á, Châu Âu. Tái tạo các bản đồ ghép của các lục địa . ( Vẽ đường viền Châu Á, Châu Âu )"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 12,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 2.2: Tên các lục địa trên bản đồ ghép : Châu Phi, Châu Úc, Châu Nam Cực Tái tạo các bản đồ ghép các lục địa. ( Vẽ đường viền Châu Úc, Châu Phi, CHâu Nam Cực)."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 13,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 2.3: - Tên các lục địa trên bản đồ ghép : Châu Bắc Mỹ, CHâu Nam Mỹ Tái tạo các bản đồ ghép các lục địa. ( Vẽ đường viền Châu Bắc Mỹ, Châu Nam Mỹ)."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 14,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 2.4: Tên các đại dương trên bản đồ ghép : Thái Bình Dương( Pacific Ocean), Đại Tây Dương( Atlantic Ocean)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 15,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 2.5: - Tên các Đại Dương trên bản đồ ghép: Ấn Độ Dương, Bắc Đại dương, Nam đại dương"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 16,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.1 - Giới thiệu các bức tranh của lục địa Châu Á ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Á)."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 17,
+    "title": "Động vật trên thế giới",
+    "description": "Giới thiệu các động vật có xương sống và không có xương sống"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 18,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.2 - Giới thiệu các bức tranh của lục địa Châu Âu ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Âu )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 19,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài4.1 - Nhận biết các bức tranh của 2 lục địa Châu Á và Châu Âu ( Folder 1 ). Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Á, Châu Âu)."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 20,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.3 - Giới thiệu các bức tranh của lục địa Châu Phi ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Phi )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 21,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.4 - Giới thiệu các bức tranh của lục địa Châu Úc ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Úc )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 22,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 4.2 - Nhận biết các bức tranh của hai lục địa : châu phi và châu Úc (folder 1)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 23,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.6 - Giới thiệu các bức tranh của lục địa Châu Nam cực ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa , Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 24,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.5 - Giới thiệu các bức tranh của lục địa Châu Bắc mỹ, Châu Nam mỹ ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Bắc Mỹ, Châu Nam Mỹ )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 25,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 4.3 - Nhận biết các bức tranh của 2 lục địa Châu Bắc mỹ, Nam mỹ và Châu Nam cực ( Folder 1 )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 26,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 5 - Vẽ các lục địa."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 27,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 6.1 - Dán nhãn các lục địa."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 28,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 6.2 - Dán nhãn các đại dương."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 29,
+    "title": "Các mảnh ghép bản đồ thế giới",
+    "description": "Bài 3.5 - Giới thiệu các bức tranh của lục địa Châu Bắc mỹ, Châu Nam mỹ ( Folder 1 ): Phong cảnh, con người & gia đình, thức ăn, văn hóa - Hàng hóa, công việc, quần áo, nhà cửa, tôn giáo, động vật, thực vật. Tái tạo các bản đồ ghép của lục địa. ( Vẽ đường viền Châu Bắc Mỹ, Châu Nam Mỹ )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 30,
+    "title": "Các mảnh ghép bản đồ lục địa:",
+    "description": "Bài 1 - Giới thiệu mảnh ghép của lục địa mà trẻ đang sinh sống - Châu Á."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 31,
+    "title": "Bài 2.1 - Giới thiệu tên các nước của Châu Á:",
+    "description": "Campuchia, Lào Bài 3.1 - Giới thiệu các bức tranh Folder 2 ( Tranh đặc trưng của các nước ). Khám phá các lá cờ trên thế giới. ( Campuchia, Lào )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 32,
+    "title": "Bài 4 - Nhận ra các bức tranh của Folder 2 ( Tranh đặc trưng của các nước )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 33,
+    "title": "Bài 2.1 - Giới thiệu tên các nước của Châu Á:",
+    "description": "Thái Lan, Trung Quốc Bài 2.2 - Giới thiệu các bức tranh Folder 2 ( Tranh đặc trưng của các nước ). Khám phá các lá cờ trên thế giới. ( Thái Lan, Trung Quốc )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 34,
+    "title": "Bài 4 - Nhận ra các bức tranh của Folder 2 ( Tranh đặc trưng của các nước )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 35,
+    "title": "Mảnh ghép bản đồ các lục địa",
+    "description": "Bài 2.2 - Giới thiệu tên các nước của Châu Á: Philipin, Malaysia, Singapore."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 36,
+    "title": "Bài 3 - Giới thiệu các bức tranh Folder 2 ( Tranh đặc trưng của các nước",
+    "description": "Khám phá các lá cờ trên thế giới. (Philipin, Malaysia, Singapore )."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 37,
+    "title": "Vẽ các nước đã học",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 38,
+    "title": "",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 39,
+    "title": "Học các phần cấu tạo ngoài của Ếch thông qua thẻ danh pháp",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 40,
+    "title": "Mảnh ghép của Ếch. Vẽ các bộ phận của Ếch",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 41,
+    "title": "Làm sách cấu tạo của ếch",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 42,
+    "title": "Học các phần cấu tạo ngoài của rùa. Thông qua thẻ danh pháp",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 43,
+    "title": "Mảnh ghép của Rùa . Vẽ các bộ phận của Rùa",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 44,
+    "title": "Làm sách cấu tạo của Rùa",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 45,
+    "title": "Học các phần bên ngoài của cá thông qua thẻ danh pháp",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 46,
+    "title": "Mảnh ghép của Cá. Vẽ các bộ phận của Cá",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 47,
+    "title": "Làm sách cấu tạo của Cá",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 48,
+    "title": "Học về cấu tạo ngoài của chim. Thông qua thẻ danh pháp các bộ phận",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 49,
+    "title": "Các mảnh ghép của chim. Vẽ các bộ phận cơ thể của chim( làm sách)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 50,
+    "title": "Học về cấu tạo ngoài của ngựa. Thông qua thẻ danh pháp các bộ phận",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 51,
+    "title": "Các mảnh ghép của ngựa . Vẽ các bộ phận cơ thể của ngựa( làm sách)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 52,
+    "title": "Giới thiệu các bộ phận của cây",
+    "description": "Làm việc với các mảnh ghép thực vật."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 53,
+    "title": "Thẻ danh pháp các bộ phận của cây",
+    "description": "+ Làm sách các bộ phận của cây"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 54,
+    "title": "Khám phá các bộ phận của rễ cây",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 55,
+    "title": "Khám phá các bộ phận của lá cây",
+    "description": "Làm việc với mảnh ghép của lá cây"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 56,
+    "title": "Khám phá cấu tạo của hoa( hoa thật và thẻ danh pháp của hoa ly)",
+    "description": "Làm việc với mảnh ghép của hoa"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 57,
+    "title": "Khám phá các bộ phận của quả ( Quả và thẻ danh pháp)",
+    "description": "Làm việc với mảnh ghép của quả"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 58,
+    "title": "Khám phá các bộ phận của hạt ( Thẻ danh pháp của hạt)",
+    "description": "Làm việc với mảnh ghép của hạt."
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 59,
+    "title": "Sự hình thành đất và nước",
+    "description": "Bài 1.1 Khay đất và nước ( hòn đảo và hồ nước)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 60,
+    "title": "Sự hình thành đất và nước",
+    "description": "Bài 1.2 Khay đất và nước ( Vịnh , mũi đất)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 61,
+    "title": "Sự hình thành đất và nước",
+    "description": "Bà 1.3 Khay đất và nước ( eo đất và eo biển )"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 62,
+    "title": "Sự hình thành đất và nước",
+    "description": "Bài 1.4 Khay đất và nước ( quần đảo và hệ thống hồ )"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 63,
+    "title": "Bài 2.1: Thẻ hình thành đất và nước",
+    "description": "( hòn đảo/hồ nước/ vịnh/ mũi đất)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 64,
+    "title": "Bài 2.2 : Thẻ hình thành đất và nước",
+    "description": "( Eo đất/ eo biển /quần đảo/ hệ thống hồ)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 65,
+    "title": "Bài 3.1 : Dãn nhãn các hình thái đất ( hòn đảo /hồ nước / vịnh/ mũi đất)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 66,
+    "title": "Bài 3.2 : Dãn nhãn các hình thái đất ( Eo đất/ eo biển /quần đảo/ hệ thống hồ)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 67,
+    "title": "Sự hình thành đất và nước",
+    "description": "Bài 1.1 Khay đất và nước ( hòn đảo và hồ nước)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 68,
+    "title": "Bài 4: Thẻ phân loại các dạng đất và nước",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 69,
+    "title": "Bài 5.1:Định nghĩa sự hình thành đất và nước",
+    "description": "( hòn đảo /hồ nước / vịnh/ mũi đất)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 70,
+    "title": "Bài 5.2 :Định nghĩa sự hình thành đất và nước ( Eo đất/ eo biển /quần đảo/ hệ thống hồ)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 71,
+    "title": "Bài 1 – Bản đồ ghép nước Việt Nam",
+    "description": "Bài 3 – Giới thiệu bức tranh Folder 3 ( tranh ảnh đặc trưng của Việt Nam). Giới thiệu lá cờ tổ quốc"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 72,
+    "title": "Bài 2.1 – Bản đồ ghép nước Việt Nam – Thành phố (Lai Châu, Sơn La, Yên Bái.)",
+    "description": "Bài 3: Giới thiệu bức tranh folder 3 ( tranh của các thành phố)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 73,
+    "title": "Bài 2.1– Bản đồ ghép nước Việt Nam – Thành phố Hà Nội, Quảng Ninh, Hải Phòng)",
+    "description": "Bài 6 – Thẻ tên các thành phố. Bài 3: Giới thiệu bức tranh folder 3 ( tranh của các thành phố)"
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 74,
+    "title": "Giới thiệu đồng hồ",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 75,
+    "title": "Đồng hồ ( giờ đúng)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 76,
+    "title": "Làm bài tập giấy của Đồng hồ ( giờ đúng)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 77,
+    "title": "Đồng hồ ( giờ 15 )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 78,
+    "title": "Làm bài tập giấy của Đồng hồ ( giờ 15 )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 79,
+    "title": "Đồng hồ ( giờ 30 )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 80,
+    "title": "Làm bài tập giấy của Đồng hồ ( giờ 30 )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 81,
+    "title": "Đồng hồ (giờ 45)",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 82,
+    "title": "Làm bài tập giấy của Đồng hồ( giờ 45 )",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 83,
+    "title": "Xem đồng hồ",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 84,
+    "title": "Bảng lịch",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 85,
+    "title": "Tạo ra cây gia đình",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 86,
+    "title": "Hiểu dòng thời gian của cuộc đời tôi",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 87,
+    "title": "Đường timelines của các ngày trong tuần",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 88,
+    "title": "Đường timelines của các tháng trong năm",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 89,
+    "title": "Thẻ trình tự của các công việc",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 90,
+    "title": "Hộp thực vật ( bài học ba bước ) Khay 1",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 91,
+    "title": "Hộp thực vật ( bài học ba bước ) Khay 2",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 92,
+    "title": "Hộp thực vật ( bài học ba bước ) Khay 3",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 93,
+    "title": "Khám phá về dung dịch",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 94,
+    "title": "Vòng đời của cây lúa",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 95,
+    "title": "Sinh sản ở động vật",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 96,
+    "title": "Sinh sản ở thực vật",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 97,
+    "title": "Cơ thể con người",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 98,
+    "title": "Khám phá về thể tích",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 99,
+    "title": "Khám phá và sự bốc hơi",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 100,
+    "title": "Thổi bong bóng xà phòng",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 101,
+    "title": "Câu chuyện lịch sử Bác Hồ",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 102,
+    "title": "Giới thiệu mảnh ghép lá cờ Việt Nam . Học chào cờ, hát quốc ca",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 103,
+    "title": "Các phản ứng hóa học",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 104,
+    "title": "Làm quả trứng mềm",
+    "description": ""
+  },
+  {
+    "domain": "VĂN HOÁ",
+    "num": 105,
+    "title": "Đồng tiền ma thuật",
+    "description": ""
+  }
+]

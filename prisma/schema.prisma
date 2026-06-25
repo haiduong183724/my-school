@@ -1,0 +1,191 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ─── Enums ────────────────────────────────────────────────────────────────────
+
+enum Role {
+  ADMIN
+  TEACHER
+}
+
+enum GradeLevel {
+  NHA_TRE      // Nhà trẻ (1–3 tuổi)
+  MAU_GIAO_BE  // Mẫu giáo bé (3–4 tuổi)
+  MAU_GIAO_NHO // Mẫu giáo nhỡ (4–5 tuổi)
+  MAU_GIAO_LON // Mẫu giáo lớn (5–6 tuổi)
+}
+
+enum Gender {
+  MALE
+  FEMALE
+}
+
+enum Domain {
+  NGON_NGU  // Ngôn ngữ
+  GIAC_QUAN // Giác quan
+  TOAN      // Toán
+  THUC_HANH // Thực hành cuộc sống
+  VAN_HOA   // Văn hoá
+}
+
+enum EvalResult {
+  ACHIEVED    // Đạt
+  PROGRESSING // Đang tiến bộ
+  NOT_YET     // Chưa đạt
+}
+
+enum ClassRole {
+  HEAD      // Giáo viên chủ nhiệm
+  ASSISTANT // Giáo viên bộ môn / phụ
+}
+
+// ─── Models ───────────────────────────────────────────────────────────────────
+
+model User {
+  id           String   @id @default(cuid())
+  email        String   @unique
+  passwordHash String
+  name         String
+  role         Role     @default(TEACHER)
+  avatar       String?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  taughtLessons Lesson[]       @relation("TeacherLessons")
+  evaluations   Evaluation[]
+  classTeachers ClassTeacher[]
+
+  @@map("users")
+}
+
+model AcademicYear {
+  id        String   @id @default(cuid())
+  name      String   @unique // vd: "2024-2025"
+  startDate DateTime
+  endDate   DateTime
+  isCurrent Boolean  @default(false)
+  createdAt DateTime @default(now())
+
+  classes Class[]
+
+  @@map("academic_years")
+}
+
+model Class {
+  id             String     @id @default(cuid())
+  name           String     // vd: "Lớp Bướm"
+  gradeLevel     GradeLevel
+  academicYearId String
+  headTeacherId  String?    // cache giáo viên chủ nhiệm
+  capacity       Int        @default(30)
+  createdAt      DateTime   @default(now())
+  updatedAt      DateTime   @updatedAt
+
+  academicYear AcademicYear    @relation(fields: [academicYearId], references: [id])
+  enrollments  ClassEnrollment[]
+  lessons      Lesson[]
+  teachers     ClassTeacher[]
+
+  @@unique([name, academicYearId])
+  @@map("classes")
+}
+
+model Student {
+  id          String   @id @default(cuid())
+  code        String?  @unique
+  fullName    String
+  dateOfBirth DateTime
+  gender      Gender
+  photo       String?
+  parentName  String
+  parentPhone String
+  address     String?
+  note        String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  enrollments ClassEnrollment[]
+  evaluations Evaluation[]
+
+  @@map("students")
+}
+
+model ClassEnrollment {
+  id         String   @id @default(cuid())
+  studentId  String
+  classId    String
+  enrolledAt DateTime @default(now())
+
+  student Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  class   Class   @relation(fields: [classId], references: [id], onDelete: Cascade)
+
+  @@unique([studentId, classId])
+  @@map("class_enrollments")
+}
+
+model ClassTeacher {
+  id           String    @id @default(cuid())
+  classId      String
+  userId       String
+  assignedRole ClassRole @default(ASSISTANT)
+  createdAt    DateTime  @default(now())
+
+  class Class @relation(fields: [classId], references: [id], onDelete: Cascade)
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([classId, userId])
+  @@map("class_teachers")
+}
+
+model Lesson {
+  id          String   @id @default(cuid())
+  title       String
+  domain      Domain
+  classId     String
+  teacherId   String
+  date        DateTime
+  objectives  String?
+  description String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  class       Class        @relation(fields: [classId], references: [id], onDelete: Cascade)
+  teacher     User         @relation("TeacherLessons", fields: [teacherId], references: [id])
+  evaluations Evaluation[]
+
+  @@map("lessons")
+}
+
+model LessonCatalog {
+  id          String  @id @default(cuid())
+  domain      Domain
+  lessonNum   Int
+  title       String
+  description String?
+
+  @@map("lesson_catalog")
+}
+
+model Evaluation {
+  id        String     @id @default(cuid())
+  lessonId  String
+  studentId String
+  teacherId String
+  result    EvalResult
+  comment   String?
+  createdAt DateTime   @default(now())
+  updatedAt DateTime   @updatedAt
+
+  lesson  Lesson  @relation(fields: [lessonId], references: [id], onDelete: Cascade)
+  student Student @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  teacher User    @relation(fields: [teacherId], references: [id])
+
+  @@unique([lessonId, studentId])
+  @@map("evaluations")
+}
