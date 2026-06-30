@@ -110,6 +110,9 @@ model Student {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
+  currentLessonId String?
+  currentLesson   Lesson? @relation("StudentCurrentLesson", fields: [currentLessonId], references: [id])
+
   enrollments ClassEnrollment[]
   evaluations Evaluation[]
 
@@ -155,9 +158,10 @@ model Lesson {
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
 
-  class       Class        @relation(fields: [classId], references: [id], onDelete: Cascade)
-  teacher     User         @relation("TeacherLessons", fields: [teacherId], references: [id])
-  evaluations Evaluation[]
+  class            Class     @relation(fields: [classId], references: [id], onDelete: Cascade)
+  teacher          User      @relation("TeacherLessons", fields: [teacherId], references: [id])
+  evaluations      Evaluation[]
+  currentStudents  Student[] @relation("StudentCurrentLesson")
 
   @@map("lessons")
 }

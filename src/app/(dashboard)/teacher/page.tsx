@@ -3,6 +3,7 @@ import { auth } from "@/lib/auth"
 import { prisma } from "@/lib/db"
 import { School, Users, ClipboardList } from "lucide-react"
 import { GRADE_LEVEL_LABELS } from "@/lib/utils"
+import Link from "next/link"
 
 export const metadata = { title: "Lớp của tôi" }
 
@@ -46,9 +47,10 @@ export default async function TeacherDashboard() {
       ) : (
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {myClasses.map((cls) => (
-            <div
+            <Link
               key={cls.id}
-              className="bg-card rounded-xl border border-border p-5 hover:border-primary/50 hover:shadow-sm transition-all cursor-pointer group"
+              href={`/teacher/classes/${cls.id}`}
+              className="bg-card rounded-xl border border-border p-5 hover:border-primary/50 hover:shadow-sm transition-all cursor-pointer group block"
             >
               {/* Icon */}
               <div className="w-9 h-9 bg-primary/10 rounded-lg flex items-center justify-center mb-4 group-hover:bg-primary/15 transition-colors">
@@ -74,7 +76,7 @@ export default async function TeacherDashboard() {
                   <span>{cls._count.lessons} bài học</span>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
       )}
